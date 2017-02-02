@@ -38,8 +38,8 @@
 ## Возможное решение по привязки события к ячейке
 
 ```
-$("td[data-column|='login'] input[type|='text']").click(function() {
-  alert( "Handler for .click() called." );
+$("td[data-column|='login']").on("click", function(){
+    alert("The paragraph was clicked.");
 });
 ```
 
