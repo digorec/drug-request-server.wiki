@@ -33,3 +33,15 @@
 
 Описание тут
 > https://github.com/octobercms/october/tree/master/modules/backend/widgets/table
+
+
+## Возможное решение по привязки события к ячейке
+
+```
+$("td[data-column|='login'] input[type|='text']").click(function() {
+  alert( "Handler for .click() called." );
+});
+```
+
+
+
